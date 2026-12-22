@@ -871,6 +871,8 @@
       <section class="section fade-in" id="news">
         <h2>News</h2>
         <ul class="news-list">
+          <li><span class="news-dot"></span>Released <a href="https://github.com/naeemshb/efficient-llm-reranking" target="_blank">Efficient LLM Reranking</a>, a cold-start recommendation project using ALS and LoRA fine-tuning.</li>
+          <li><span class="news-dot"></span>New <a href="https://arxiv.org/abs/2611.40333" target="_blank">arXiv preprint</a>: Efficient Low-Rank Matrix Recovery based on Randomized Least Squares.</li>
           <li><span class="news-dot"></span><i class="fas fa-medal news-medal"></i>Our paper received the <strong>Best Paper Award</strong> in the <strong>Neuroevolution Track</strong> at <strong>ACM GECCO 2026</strong> (San Jos&eacute;, Costa Rica)</li>
           <li><span class="news-dot"></span>Paper accepted at <strong>ACM GECCO 2026</strong> (San Jos&eacute;, Costa Rica): "Evolving Multi-Channel Confidence-Aware Activation Functions for Missing Data with Channel Propagation"</li>
           <li><span class="news-dot"></span>Paper accepted at <strong>SCRS ITAI 2026</strong> (Boston, USA): "One-Shot Federated Low-Rank Matrix Factorization"</li>
@@ -908,9 +910,11 @@
           </div>
 
           <div class="card">
-            <div class="card-title">Randomized Least Square for Efficient Low-Rank Matrix Recovery</div>
-            <span class="status-badge submitted">Under Review (2026)</span>
-            <br>
+            <div class="card-title">Efficient Low-Rank Matrix Recovery based on Randomized Least Squares</div>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2611.40333" target="_blank"><i class="ai ai-arxiv"></i> Preprint (arXiv)</a>
+              <a href="https://github.com/naeemshb/Randomized-matrix-recovery" target="_blank"><i class="fab fa-github"></i> Code (GitHub)</a>
+            </div>
             <button class="toggle-abstract" onclick="toggleAbstract(this)">See more</button>
             <div class="card-abstract">
               Low-rank matrix recovery is a fundamental problem. Popular recovery techniques such as alternate least square (ALS) or nuclear norm minimization all require iterative optimization of the recovered matrix, which limits their efficiency. In this paper, we propose an extremely fast recovery technique based on randomized least square (RLSMR). It does not require iterative optimization, for it randomly assigns one low-rank factor and only optimizes another low-rank factor once (which are then used to recover the matrix). In experiment, we show RLSMR runs substantially faster than other techniques while maintaining competitive performance.
@@ -935,6 +939,16 @@
         <h2>Projects</h2>
 
         <div class="card-list">
+          <div class="card">
+            <span class="status-badge accepted">Featured Project</span>
+            <div class="card-title">
+              <a href="https://github.com/naeemshb/efficient-llm-reranking" target="_blank"><i class="fab fa-github"></i> Efficient LLM Reranking &mdash; Cold-Start Recommendation with a LoRA-Tuned Qwen3-0.6B</a>
+            </div>
+            <div class="card-description">
+              A cold-start movie recommender on MovieLens-1M that pairs a centered ALS hybrid with a Qwen3-0.6B reranker fine-tuned with LoRA, updating 1.7% of the weights on a laptop. Across three splits, blending the two raised mean NDCG@10 from 0.228 to 0.245 (+7.7%) compared with the hybrid-plus-popularity baseline. Comparisons use paired tests, and the saved results can be re-checked offline.
+            </div>
+            <div class="project-tech"><i class="fas fa-code"></i> Python, PyTorch, Hugging Face Transformers, PEFT (LoRA), sentence-transformers, NumPy</div>
+          </div>
           <div class="card">
             <span class="status-badge accepted">Featured Project</span>
             <div class="card-title">
@@ -1118,6 +1132,7 @@
             <span class="skill-tag"><i class="devicon-pandas-plain"></i> Pandas</span>
             <span class="skill-tag"><i class="fas fa-link"></i> LangChain</span>
             <span class="skill-tag"><i class="fas fa-face-smile"></i> Hugging Face</span>
+            <span class="skill-tag"><i class="fas fa-sliders"></i> LoRA (PEFT)</span>
             <span class="skill-tag"><i class="fas fa-database"></i> ChromaDB</span>
           </div>
         </div>
@@ -1164,7 +1179,7 @@
       <a href="https://github.com/naeemshb" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
       <a href="https://www.linkedin.com/in/naeem-shahabi-sani-a50909254/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
     </div>
-    <p>&copy; 2026 Naeem Shahabi Sani. Last updated: February 2026.</p>
+    <p>&copy; 2026 Naeem Shahabi Sani. Last updated: December 2026.</p>
   </footer>
 
   <script>

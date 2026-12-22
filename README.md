@@ -1,3 +1,3 @@
 # NaeemShahabiSani
 
-This is my personal website built using Jekyll and Minimal Mistakes. It showcases my teaching, research, and selected publications in the field of feature engineering and machine learning.
+This is my personal website, built as a static HTML page and hosted on GitHub Pages. It showcases my teaching, research, projects, and selected publications.
